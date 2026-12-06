@@ -12,6 +12,6 @@
 node main.ts
 ```
 
-Writes the entry line to `/output/entry.txt` (absolute path, no trailing newline) and prints it to stdout. Node 22, zero dependencies.
+Prints the entry line to stdout and writes it to `/output/entry.txt` (absolute path, no trailing newline). Node 22, zero dependencies.
 
 My entry for the [make.fun](https://make.fun/) bounty "What Your Rice Cooker Has Been Waiting to Say".
