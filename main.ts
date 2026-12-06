@@ -1,7 +1,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const entry: string =
-  "Two thousand nights I've watched you eat my rice standing over the sink. We have four chairs.";
+  "You've said 'just one cup' every night for six years. I have never once believed you.";
 
 // Gate: UTF-8 text of 1 to 140 characters, not only white space.
 if (entry.length < 1 || entry.length > 140 || entry.trim().length === 0) {
